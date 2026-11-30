@@ -79,7 +79,7 @@ The project has **3 report pages** connected through navigation buttons, so the 
 | **Dataset Name** | Sample – Superstore |
 | **Type** | Retail / e-commerce order data |
 | **Granularity** | One row per order line item |
-| **Source File** | Excel / CSV (Superstore Sales) |
+| **Source** | 🔗 [Kaggle – Superstore Dataset]((https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)) 
 
 ### Columns Used in the Report
 
