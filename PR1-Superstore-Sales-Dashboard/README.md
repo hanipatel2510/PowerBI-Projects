@@ -131,17 +131,17 @@ The report contains **3 pages**:
 
 ### 🏠 Home Page
 <p align="center">
-  <img src="screenshots/01-home-page.png" alt="Home Page" width="90%"/>
+  <img src="screenshot/01-home-page.png" alt="Home Page" width="90%"/>
 </p>
 
 ### 📊 Dashboard Page
 <p align="center">
-  <img src="screenshots/02-dashboard-page.png" alt="Dashboard Page" width="90%"/>
+  <img src="screenshot/02-dashboard-page.png" alt="Dashboard Page" width="90%"/>
 </p>
 
 ### 🧾 Order Details Page
 <p align="center">
-  <img src="screenshots/03-order-details-page.png" alt="Order Details Page" width="90%"/>
+  <img src="screenshot/03-order-details-page.png" alt="Order Details Page" width="90%"/>
 </p>
 
 ---
