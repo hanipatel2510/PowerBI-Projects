@@ -127,8 +127,6 @@ The report contains **3 pages**:
 
 ## 📸 Screenshots
 
-> Replace the image paths below with your own screenshots after uploading them into the `screenshots/` folder of this repository.
-
 ### 🏠 Home Page
 <p align="center">
   <img src="Screenshot/01-home-page.png" alt="Home Page" width="90%"/>
