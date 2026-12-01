@@ -278,7 +278,7 @@ PR1-Superstore-Sales-Dashboard/
 
 ## 👤 Author
 
-**Your Name**
+**Hanee Patel**
 Power BI Practical Report — PR 1
 Red & White Skill Education
 
