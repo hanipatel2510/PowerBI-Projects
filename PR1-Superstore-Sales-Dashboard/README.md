@@ -17,7 +17,7 @@
 Watch the project demonstration to explore the report pages, KPI cards, charts, slicers and navigation flow.
 
 <p align="center">
-  🔗 <b>Project Demo Video:</b> ▶️ <a href="PASTE-YOUR-GOOGLE-DRIVE-LINK-HERE">Watch on Google Drive</a>
+  🔗 <b>Project Demo Video:</b> ▶️ <a href="https://drive.google.com/file/d/1uVF5jLZSK00J3Bn-CgQcXUOl4cX5QPNm/view?usp=sharing">Watch on Google Drive</a>
 </p>
 
 ---
@@ -124,24 +124,29 @@ The report contains **3 pages**:
 - Date hierarchy allows drilling from **Year → Quarter → Month → Day**.
 
 ---
-
-## 📸 Screenshots
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=160&section=header&text=Screenshots&fontSize=50&fontColor=ffffff&fontAlignY=40&desc=Dashboard%20Preview&descSize=20&descAlignY=62" alt="Screenshots" width="100%"/>
+</p>
 
 ### 🏠 Home Page
 <p align="center">
-  <img src="Screenshot/01-home-page.png" alt="Home Page" width="90%"/>
+  <img src="Screenshort/01-home-page.png" alt="Home Page" width="90%"/>
 </p>
 
 ### 📊 Dashboard Page
 <p align="center">
-  <img src="Screenshot/02-dashboard-page.png" alt="Dashboard Page" width="90%"/>
+  <img src="Screenshort/02-dashboard-page.png" alt="Dashboard Page" width="90%"/>
 </p>
 
 ### 🧾 Order Details Page
 <p align="center">
-  <img src="Screenshot/03-order-details-page.png" alt="Order Details Page" width="90%"/>
+  <img src="Screenshort/03-order-details-page.png" alt="Order Details Page" width="90%"/>
 </p>
 
+### 🎛️ Filter Pane
+<p align="center">
+  <img src="Screenshort/04-filter-pane.png" alt="Page Level Filter" width="40%"/>
+</p>
 ---
 
 ## 📈 Key KPIs
@@ -277,7 +282,5 @@ PR1-Superstore-Sales-Dashboard/
 Power BI Practical Report — PR 1
 Red & White Skill Education
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=90&section=footer" alt="footer" width="100%"/>
-</p>
+
 
