@@ -29,18 +29,20 @@ Watch the project demonstration to explore the report pages, KPI cards, charts, 
 | 1 | 🎥 Project Demo | Video walkthrough of the project |
 | 2 | 📖 Project Overview | Introduction to the project |
 | 3 | 🎯 Objectives | Goals of the project |
-| 4 | 🗂️ Dataset Description | Details of the dataset and its columns |
-| 5 | 🧱 Report Structure | The 3 pages of the report |
-| 6 | 📸 Screenshots | Screenshots of the Home, Dashboard and Order Details pages |
-| 7 | 📈 Key KPIs | The 4 KPI cards |
-| 8 | 📊 Visualizations Used | Charts, cards and table used in the report |
-| 9 | 🎛️ Slicers & Interactivity | Region and Category slicers |
-| 10 | 🧭 Navigation Design | How users move between pages |
-| 11 | 💡 Key Insights | Insights drawn from the dashboard |
-| 12 | 🛠️ Skills Demonstrated | Skills applied in this project |
-| 13 | ▶️ How to Open This Project | Steps to open the file |
-| 14 | 📁 Repository Structure | Folder and file layout |
-| 15 | 🚀 Future Improvements | Planned enhancements |
+| 4 | 🧰 Tools & Technologies | Tools used to build the project |
+| 5 | 🗂️ Dataset Description | Details of the dataset and its columns |
+| 6 | 🧱 Report Structure | The 3 pages of the report |
+| 7 | 📸 Screenshots | Screenshots of the Home, Dashboard and Order Details pages |
+| 8 | 📈 Key KPIs | The 4 KPI cards |
+| 9 | 📊 Visualizations Used | Charts, cards and table used in the report |
+| 10 | 🎛️ Slicers & Interactivity | Region and Category slicers |
+| 11 | 🧭 Navigation Design | How users move between pages |
+| 12 | 💡 Key Insights | Insights drawn from the dashboard |
+| 13 | ✅ Business Recommendations | Suggested actions based on the insights |
+| 14 | 🛠️ Skills Demonstrated | Skills applied in this project |
+| 15 | ▶️ How to Open This Project | Steps to open the file |
+| 16 | 📁 Repository Structure | Folder and file layout |
+| 17 | 🚀 Future Improvements | Planned enhancements |
 
 ---
 
@@ -72,14 +74,33 @@ The project has **3 report pages** connected through navigation buttons, so the 
 
 ---
 
+## 🧰 Tools & Technologies
+
+| Tool | Usage |
+|---|---|
+| **Microsoft Power BI Desktop** | Report design, visuals, slicers and navigation |
+| **CSV (Sample – Superstore)** | Source dataset with 9,994 records |
+| **Power Query** | Loading and preparing the data |
+| **GitHub** | Version control and project hosting |
+
+---
+
 ## 🗂️ Dataset Description
 
-| Item | Details |
+The report is built on the **Sample – Superstore** retail dataset, which contains **9,994 order records** (one row per order line item) stored in a single CSV file.
+
+### 📦 Dataset at a Glance
+
+| 🔹 Item | 🔸 Details |
 |---|---|
 | **Dataset Name** | Sample – Superstore |
-| **Type** | Retail / e-commerce order data |
-| **Granularity** | One row per order line item |
-| **Source** | 🔗 [Kaggle – Superstore Dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final) 
+| **Total Records** | 9,994 rows |
+| **Source Format** | CSV (imported into Power BI Desktop) |
+| **Business Domain** | Retail / E-commerce sales |
+| **Granularity** | One row = one product line inside an order |
+| **Measures Analysed** | Sales, Profit, Quantity, Discount |
+| **Dimensions Used** | Region, Category, Sub Category, Customer Name, Order Date |
+| **Source** | 🔗 [Kaggle – Superstore Dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final) |
 
 ### Columns Used in the Report
 
@@ -147,6 +168,7 @@ The report contains **3 pages**:
 <p align="center">
   <img src="Screenshort/04-filter-pane.png" alt="Page Level Filter" width="40%"/>
 </p>
+
 ---
 
 ## 📈 Key KPIs
@@ -201,7 +223,7 @@ The report uses **Page Navigation** actions, so users never need to use the page
          ┌─────────┴─────────┐
          ▼                   ▼
  ┌───────────────┐   ┌────────────────┐
- │ 📊 Dashboard  │   │ 🧾 Order Detail │
+ │ 📊 Dashboard  │   │ 🧾 Order Details │
  └───────────────┘   └────────────────┘
 ```
 
@@ -215,13 +237,21 @@ The report uses **Page Navigation** actions, so users never need to use the page
 
 ## 💡 Key Insights
 
-> Fill in the exact numbers from your own dashboard after applying filters. Sample statements are given below — edit them to match what your report actually shows.
+- 💰 The store generated **$2.30M in total sales** and **$286K in profit**, a profit margin of about **12.5%**.
+- 🌍 **West** is the most profitable region (**$108K**), followed by **East** (**$92K**). **Central** is the weakest at **$40K**.
+- 🗃️ **Technology** leads in sales (**$836K**), ahead of **Furniture** (**$742K**) and **Office Supplies** (**$719K**).
+- 💸 The average discount is **15.6%**, which is worth watching because heavy discounting can eat into profit.
+- 📦 A total of **37,873 units** were sold across **9,994 order lines** (5,009 unique orders from 793 customers).
+- 🧾 The **Order Details** page lets a manager trace any number back to the exact orders and customers behind it.
 
-- 💰 The report gives an instant view of **overall sales and profit performance**.
-- 🌍 The **Regional Profit Distribution** chart makes it easy to spot the **best-performing** and **weakest** regions.
-- 🗃️ The **Category-wise sales** chart shows which product category contributes the largest share of revenue.
-- 💸 The **Average Discount** KPI helps judge whether discounting is too aggressive compared with profit.
-- 🧾 The **Order Details** page lets a manager trace any number back to the **exact orders and customers** behind it.
+---
+
+## ✅ Business Recommendations
+
+- 🌍 **Study the Central region** — it earns only **$40K** profit compared to **$108K** in the West, so pricing and costs there need a closer look.
+- 💸 **Review discount policy** — an average discount of **15.6%** can reduce margins, so discounts should be targeted rather than applied widely.
+- 💻 **Promote Technology** — it is the top category by sales (**$836K**), so it is a strong candidate for marketing focus.
+- 📦 **Track order-level losses** — use the Order Details page to find orders with negative profit and fix the cause.
 
 ---
 
@@ -256,11 +286,13 @@ The report uses **Page Navigation** actions, so users never need to use the page
 PR1-Superstore-Sales-Dashboard/
 │
 ├── PR1_Superstore_Sales_Dashboard.pbix   # Power BI report file
+├── Sample - Superstore.csv               # Original dataset (9,994 records)
 ├── README.md                             # Project documentation
-└── screenshots/
+└── Screenshort/
     ├── 01-home-page.png
     ├── 02-dashboard-page.png
-    └── 03-order-details-page.png
+    ├── 03-order-details-page.png
+    └── 04-filter-pane.png
 ```
 
 ---
