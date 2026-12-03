@@ -169,6 +169,18 @@ The report contains **3 pages**:
   <img src="Screenshort/04-filter-pane.png" alt="Page Level Filter" width="40%"/>
 </p>
 
+## 🔗 Data Model View
+
+<p align="center">
+  <img src="images/data-model-view.png" alt="Data Model View" width="500">
+</p>
+
+## 🔗 Dataset View
+
+<p align="center">
+  <img src="images/dataset-view.png" alt="Dataset View" width="350">
+</p>
+
 ---
 
 ## 📈 Key KPIs
