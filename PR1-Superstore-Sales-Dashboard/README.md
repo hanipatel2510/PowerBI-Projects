@@ -17,7 +17,7 @@
 Watch the project demonstration to explore the report pages, KPI cards, charts, slicers and navigation flow.
 
 <p align="center">
-  🔗 <b>Project Demo Video:</b> ▶️ <a href="https://drive.google.com/file/d/1uVF5jLZSK00J3Bn-CgQcXUOl4cX5QPNm/view?usp=sharing">Watch on Google Drive</a>
+  🔗 <b>Project Demo Video:</b> ▶️ <a href="https://drive.google.com/file/d/1MPSBlpyGrzU-og-923cv7zj23gvdXMdU/view?usp=sharing">Watch on Google Drive</a>
 </p>
 
 ---
@@ -169,16 +169,14 @@ The report contains **3 pages**:
   <img src="Screenshort/04-filter-pane.png" alt="Page Level Filter" width="40%"/>
 </p>
 
-## 🔗 Data Model View
-
+### 🔗 Data Model View
 <p align="center">
-  <img src="images/data-model-view.png" alt="Data Model View" width="500">
+  <img src="Screenshort/05-data-model-view.png" alt="Data Model View" width="500"/>
 </p>
 
-## 🔗 Dataset View
-
+### 📋 Dataset View
 <p align="center">
-  <img src="images/dataset-view.png" alt="Dataset View" width="350">
+  <img src="Screenshort/06-dataset-view.png" alt="Dataset View" width="350"/>
 </p>
 
 ---
