@@ -32,7 +32,7 @@ Watch the project demonstration to explore the report pages, KPI cards, charts, 
 | 4 | 🧰 Tools & Technologies | Tools used to build the project |
 | 5 | 🗂️ Dataset Description | Details of the dataset and its columns |
 | 6 | 🧱 Report Structure | The 3 pages of the report |
-| 7 | 📸 Screenshots | Screenshots of the Home, Dashboard and Order Details pages |
+| 7 | 📸 Screenshots | Home, Dashboard, Order Details, Filter Pane, Data Model and Dataset views |
 | 8 | 📈 Key KPIs | The 4 KPI cards |
 | 9 | 📊 Visualizations Used | Charts, cards and table used in the report |
 | 10 | 🎛️ Slicers & Interactivity | Region and Category slicers |
@@ -275,6 +275,7 @@ The report uses **Page Navigation** actions, so users never need to use the page
 - ✅ Designing **multi-page reports** with navigation buttons
 - ✅ Consistent **dashboard layout, theme and typography**
 - ✅ Presenting insights in a clear, business-friendly way
+- ✅ Understanding of the **data model** and dataset structure in Power BI
 
 ---
 
@@ -302,7 +303,9 @@ PR1-Superstore-Sales-Dashboard/
     ├── 01-home-page.png
     ├── 02-dashboard-page.png
     ├── 03-order-details-page.png
-    └── 04-filter-pane.png
+    ├── 04-filter-pane.png
+    ├── 05-data-model-view.png
+    └── 06-dataset-view.png
 ```
 
 ---
