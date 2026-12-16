@@ -90,6 +90,11 @@ This project solves that by bringing all key information into **one interactive 
 ### 4. Branch Performance
 <img src="screenshots/branch-performance.png" alt="HDFC Bank Dashboard - Branch Performance" width="100%">
 
+### 5. Data Model (Model View)
+<img src="screenshots/model-view.png" alt="HDFC Bank Dashboard - Model View" width="100%">
+
+> The data model shows how the tables in this report are connected to each other.
+
 ---
 
 ## 📊 Report Pages
@@ -161,7 +166,8 @@ HDFC-Bank-Growth-Insights/
 │   ├── home.png
 │   ├── deposit-vs-target.png
 │   ├── loan-portfolio.png
-│   └── branch-performance.png
+│   ├── branch-performance.png
+│   └── model-view.png
 │
 ├── pr3-HDFC-Bank-Report.pbix
 └── README.md
