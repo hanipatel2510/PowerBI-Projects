@@ -93,8 +93,6 @@ This project solves that by bringing all key information into **one interactive 
 ### 5. Data Model (Model View)
 <img src="screenshots/model-view.png" alt="HDFC Bank Dashboard - Model View" width="100%">
 
-> The data model shows how the tables in this report are connected to each other.
-
 ---
 
 ## 📊 Report Pages
