@@ -79,19 +79,19 @@ This project solves that by bringing all key information into **one interactive 
 ## 🖥️ Dashboard Preview
 
 ### 1. Home Page
-<img src="screenshort/home.png" alt="HDFC Bank Dashboard - Home Page" width="100%">
+<img src="Screenshort/home.png" alt="HDFC Bank Dashboard - Home Page" width="100%">
 
 ### 2. Deposit vs Target
-<img src="screenshort/deposit-vs-target.png" alt="HDFC Bank Dashboard - Deposit vs Target" width="100%">
+<img src="Screenshort/deposit-vs-target.png" alt="HDFC Bank Dashboard - Deposit vs Target" width="100%">
 
 ### 3. Loan Portfolio
-<img src="screenshort/loan-portfolio.png" alt="HDFC Bank Dashboard - Loan Portfolio" width="100%">
+<img src="Screenshort/loan-portfolio.png" alt="HDFC Bank Dashboard - Loan Portfolio" width="100%">
 
 ### 4. Branch Performance
-<img src="screenshort/branch-performance.png" alt="HDFC Bank Dashboard - Branch Performance" width="100%">
+<img src="Screenshort/branch-performance.png" alt="HDFC Bank Dashboard - Branch Performance" width="100%">
 
 ### 5. Data Model (Model View)
-<img src="screenshorts/model-view.png" alt="HDFC Bank Dashboard - Model View" width="100%">
+<img src="Screenshorts/model-view.png" alt="HDFC Bank Dashboard - Model View" width="100%">
 
 ---
 
