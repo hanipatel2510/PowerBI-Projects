@@ -91,7 +91,7 @@ This project solves that by bringing all key information into **one interactive 
 <img src="Screenshort/branch-performance.png" alt="HDFC Bank Dashboard - Branch Performance" width="100%">
 
 ### 5. Data Model (Model View)
-<img src="Screenshorts/model-view.png" alt="HDFC Bank Dashboard - Model View" width="100%">
+<img src="Screenshort/model-view.png" alt="HDFC Bank Dashboard - Model View" width="100%">
 
 ---
 
@@ -160,7 +160,7 @@ This project solves that by bringing all key information into **one interactive 
 ```text
 HDFC-Bank-Growth-Insights/
 │
-├── screenshots/
+├── Screenshort/
 │   ├── home.png
 │   ├── deposit-vs-target.png
 │   ├── loan-portfolio.png
