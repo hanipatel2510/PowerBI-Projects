@@ -19,7 +19,7 @@ A multi-page interactive report exploring **banking growth, deposits vs targets,
 Watch the project demonstration to explore the report pages, KPI cards, charts, slicers and navigation flow.
 
 <p align="center">
-  🔗 <b>Project Demo Video:</b> ▶️ <a href="https://drive.google.com/file/d/1MPSBlpyGrzU-og-923cv7zj23gvdXMdU/view?usp=sharing">Watch on Google Drive</a>
+  🔗 <b>Project Demo Video:</b> ▶️ <a href="https://drive.google.com/file/d/1hURsnEKf9H3b1zz4WfXu3gTrpz3MGD3o/view?usp=sharing">Watch on Google Drive</a>
 </p>
 
 ---
