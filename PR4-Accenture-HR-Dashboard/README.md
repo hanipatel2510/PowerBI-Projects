@@ -63,7 +63,7 @@ The report contains five analytical pages:
 
 ### 01. Workforce Overview
 <p align="center">
-  <img src="screenshorts/01-Workforce-Overview.png" alt="Workforce Overview Dashboard" width="100%">
+  <img src="screenshorts/01-Workforce-overview.png" alt="Workforce Overview Dashboard" width="100%">
 </p>
 
 ### 02. Attrition & Retention
@@ -83,7 +83,7 @@ The report contains five analytical pages:
 
 ### 05. Executive Summary
 <p align="center">
-  <img src="screenshorts/05-Executive-Summary.webp" alt="Executive HR Summary Dashboard" width="100%">
+  <img src="screenshorts/05-Executive-Summary.png" alt="Executive HR Summary Dashboard" width="100%">
 </p>
 
 ### 06. Data Model
@@ -134,11 +134,11 @@ Accenture-India-HR-Analytics/
 │
 ├── screenshots/
 │   ├── Home-page.png
-│   ├── 01-Workforce-Overview.png
+│   ├── 01-Workforce-overview.png
 │   ├── 02-Attrition-Retention.png
 │   ├── 03-Compensation-Analytics.png
 │   ├── 04-Performance-Promotion.png
-│   ├── 05-Executive-Summary.png
+│   ├── 05-Executive-summary.png
 │   └── 06-data-model.png
 │
 └── Accenture-India-HR-Analytics.pbix
