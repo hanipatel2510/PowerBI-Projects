@@ -32,7 +32,7 @@ The report includes a welcome page, two analytical dashboard pages, and a connec
 
 ### 1. Sales Overview
 
-![Sales Overview Dashboard](02-Sales-Dashboard.png)
+![Sales Overview Dashboard](screenshots/02-Sales-Dashboard.png)
 
 Get a high-level view of sales and orders through:
 
