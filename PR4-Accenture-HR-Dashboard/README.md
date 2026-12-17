@@ -58,38 +58,38 @@ The report contains five analytical pages:
 ### 00. Home Page
 <!-- Add your Home Page screenshot as: screenshots/00-home-page.png -->
 <p align="center">
-  <img src="screenshots/Home-page.png" alt="Accenture India HR Analytics Dashboard Home Page" width="100%">
+  <img src="screenshorts/Home-page.png" alt="Accenture India HR Analytics Dashboard Home Page" width="100%">
 </p>
 
 ### 01. Workforce Overview
 <p align="center">
-  <img src="screenshots/01-Workforce-Overview.png" alt="Workforce Overview Dashboard" width="100%">
+  <img src="screenshorts/01-Workforce-Overview.png" alt="Workforce Overview Dashboard" width="100%">
 </p>
 
 ### 02. Attrition & Retention
 <p align="center">
-  <img src="screenshots/02-Attrition-Retention.png" alt="Attrition and Retention Dashboard" width="100%">
+  <img src="screenshorts/02-Attrition-Retention.png" alt="Attrition and Retention Dashboard" width="100%">
 </p>
 
 ### 03. Compensation Analytics
 <p align="center">
-  <img src="screenshots/03-Compensation-Analytics.png" alt="Compensation Analytics Dashboard" width="100%">
+  <img src="screenshorts/03-Compensation-Analytics.png" alt="Compensation Analytics Dashboard" width="100%">
 </p>
 
 ### 04. Performance & Promotion
 <p align="center">
-  <img src="screenshots/04-Performance-Promotion.png" alt="Performance and Promotion Dashboard" width="100%">
+  <img src="screenshorts/04-Performance-Promotion.png" alt="Performance and Promotion Dashboard" width="100%">
 </p>
 
 ### 05. Executive Summary
 <p align="center">
-  <img src="screenshots/05-Executive-Summary.webp" alt="Executive HR Summary Dashboard" width="100%">
+  <img src="screenshorts/05-Executive-Summary.webp" alt="Executive HR Summary Dashboard" width="100%">
 </p>
 
 ### 06. Data Model
 <!-- Add your Data Model screenshot as: screenshots/06-data-model.png -->
 <p align="center">
-  <img src="screenshots/06-data-model.png" alt="Power BI Data Model" width="100%">
+  <img src="screenshorts/06-data-model.png" alt="Power BI Data Model" width="100%">
 </p>
 
 ## 📊 Key Metrics & Analysis
