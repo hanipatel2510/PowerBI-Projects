@@ -12,6 +12,16 @@
 
 ---
 
+## 🎥 Project Demo
+
+Watch the project demonstration to explore the report pages, KPI cards, charts, slicers and navigation flow.
+
+<p align="center">
+  🔗 <b>Project Demo Video:</b> ▶️ <a href="https://drive.google.com/file/d/1MPSBlpyGrzU-og-923cv7zj23gvdXMdU/view?usp=sharing">Watch on Google Drive</a>
+</p>
+
+---
+
 ## 📌 Project Overview
 
 The **Myntra Sales Analytics Dashboard** transforms fashion retail data into easy-to-understand visuals. It brings together sales performance, brand and category insights, product inventory, order status, and city-tier analysis in a navigable Power BI report.
