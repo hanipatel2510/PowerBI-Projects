@@ -6,7 +6,7 @@
 
 **An interactive Power BI dashboard for exploring fashion sales, product performance, inventory, and order trends.**
 
-![Myntra Analytics Home Page](Screenshots/01-Home-Page.png)
+![Myntra Analytics Home Page](Screenshorts/01-Home-Page.png)
 
 </div>
 
