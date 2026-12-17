@@ -6,7 +6,7 @@
 
 **An interactive Power BI dashboard for exploring fashion sales, product performance, inventory, and order trends.**
 
-![Myntra Analytics Home Page](01-Home-Page.png)
+![Myntra Analytics Home Page](Screenshots/01-Home-Page.png)
 
 </div>
 
@@ -32,7 +32,7 @@ The report includes a welcome page, two analytical dashboard pages, and a connec
 
 ### 1. Sales Overview
 
-![Sales Overview Dashboard](screenshots/02-Sales-Dashboard.png)
+![Sales Overview Dashboard](Screenshorts/02-Sales-Dashboard.png)
 
 Get a high-level view of sales and orders through:
 
@@ -45,7 +45,7 @@ Get a high-level view of sales and orders through:
 
 ### 2. Product Analysis
 
-![Product Analysis Dashboard](03-Product-Dashboard.png)
+![Product Analysis Dashboard](Screenshorts/03-Product-Dashboard.png)
 
 Explore product-level performance with:
 
@@ -59,7 +59,7 @@ Explore product-level performance with:
 
 ### 3. Data Model
 
-![Power BI Data Model](04-Model-View.png)
+![Power BI Data Model](Screenshorts/04-Model-View.png)
 
 The Power BI model view shows relationships between the product catalog, web catalog, inventory, and multiple order datasets.
 
