@@ -63,7 +63,7 @@ The report contains five analytical pages:
 
 ### 01. Workforce Overview
 <p align="center">
-  <img src="screenshorts/01-Workforce-overview.png" alt="Workforce Overview Dashboard" width="100%">
+  <img src="screenshorts/01-Workfoce-overview.png" alt="Workforce Overview Dashboard" width="100%">
 </p>
 
 ### 02. Attrition & Retention
