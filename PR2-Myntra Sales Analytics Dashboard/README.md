@@ -1,19 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E5336A,100:FFB36B&height=300&section=header&text=Myntra%20Sales%20%26%20Product%20Dashboard&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Power%20BI%20Based%20Fashion%20E-Commerce%20Analytics%20Project&descSize=22&descAlignY=58" alt="Myntra Sales & Product Dashboard Banner" width="100%">
-</p>
 
-<p align="center">
-  A multi-page interactive report exploring <b>sales performance, product categories, brands, and customer trends</b>.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TOOL-POWER%20BI-F2C811?style=for-the-badge&labelColor=555555" alt="Tool">
-  <img src="https://img.shields.io/badge/DOMAIN-E--COMMERCE%20%26%20FASHION-E5336A?style=for-the-badge&labelColor=555555" alt="Domain">
-  <img src="https://img.shields.io/badge/REPORT%20PAGES-4-FF3F6C?style=for-the-badge&labelColor=555555" alt="Report Pages">
-  <img src="https://img.shields.io/badge/STATUS-COMPLETED-44CC11?style=for-the-badge&labelColor=555555" alt="Status">
-</p>
-
----
 
 ## 🎥 Project Demo
 
