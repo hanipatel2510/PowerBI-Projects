@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C2185B,50:D81B60,100:E65100&height=170&section=header&text=Myntra%20Sales%20and%20Product%20Dashboard&fontSize=38&fontColor=ffffff&desc=Power%20BI%20Based%20Fashion%20E-Commerce%20Analytics%20Project&descSize=16&descAlignY=68" alt="Myntra Sales and Product Dashboard Banner" width="100%"/>
+</p>
+
+
 
 
 ## 🎥 Project Demo
@@ -5,7 +10,7 @@
 Watch the project demonstration to explore the report pages, KPI cards, charts, slicers and navigation flow.
 
 <p align="center">
-  🔗 <b>Project Demo Video:</b> ▶️ <a href="https://drive.google.com/file/d/1MPSBlpyGrzU-og-923cv7zj23gvdXMdU/view?usp=sharing">Watch on Google Drive</a>
+  🔗 <b>Project Demo Video:</b> ▶️ <a href="https://drive.google.com/file/d/1Nx7fToEBQzP6EJAPldJrH9NXHBYgzvcO/view?usp=sharing">Watch on Google Drive</a>
 </p>
 
 ---
