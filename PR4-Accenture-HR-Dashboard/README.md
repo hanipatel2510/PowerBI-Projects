@@ -1,17 +1,14 @@
 
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:460073,50:7500C0,100:A100FF&height=170&section=header&text=Accenture%20India%20-%20HR%20Analytics%20Dashboard&fontSize=36&fontColor=ffffff&desc=Power%20BI%20Based%20Workforce%20and%20HR%20Intelligence%20Project&descSize=16&descAlignY=68" alt="Accenture India HR Analytics Dashboard Banner" width="100%"/>
 
-# 💜 Accenture India – HR Analytics Dashboard
 
-### Power BI | Human Resources Analytics | Workforce Insights
-
-<p>
+An interactive HR analytics dashboard designed to explore workforce distribution, employee attrition, compensation, performance, promotions, and executive-level HR insights.
+  
   <img src="https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/Domain-HR%20Analytics-6A1B9A?style=for-the-badge" alt="HR Analytics">
   <img src="https://img.shields.io/badge/Status-Completed-239B56?style=for-the-badge" alt="Completed">
-</p>
-
-**An interactive HR analytics dashboard designed to explore workforce distribution, employee attrition, compensation, performance, promotions, and executive-level HR insights.**
+  
 
 </div>
 
