@@ -1,14 +1,17 @@
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E5336A,100:FFB36B&height=300&section=header&text=Myntra%20Sales%20%26%20Product%20Dashboard&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Power%20BI%20Based%20Fashion%20E-Commerce%20Analytics%20Project&descSize=22&descAlignY=58" alt="Myntra Sales & Product Dashboard Banner" width="100%">
+</p>
 
-# 🛍️ Myntra Sales Analytics Dashboard
+<p align="center">
+  A multi-page interactive report exploring <b>sales performance, product categories, brands, and customer trends</b>.
+</p>
 
-### Explore. Analyze. Excel.
-
-**An interactive Power BI dashboard for exploring fashion sales, product performance, inventory, and order trends.**
-
-![Myntra Analytics Home Page](Screenshorts/01-Home-Page.png)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/TOOL-POWER%20BI-F2C811?style=for-the-badge&labelColor=555555" alt="Tool">
+  <img src="https://img.shields.io/badge/DOMAIN-E--COMMERCE%20%26%20FASHION-E5336A?style=for-the-badge&labelColor=555555" alt="Domain">
+  <img src="https://img.shields.io/badge/REPORT%20PAGES-4-FF3F6C?style=for-the-badge&labelColor=555555" alt="Report Pages">
+  <img src="https://img.shields.io/badge/STATUS-COMPLETED-44CC11?style=for-the-badge&labelColor=555555" alt="Status">
+</p>
 
 ---
 
@@ -30,7 +33,13 @@ The report includes a welcome page, two analytical dashboard pages, and a connec
 
 ## 📊 Dashboard Preview
 
-### 1. Sales Overview
+### 1. Home Page
+
+![Home Page](Screenshorts/01-Home-Page.png)
+
+The welcome page of the report, from where you can navigate to the **Sales Overview** and **Product Analysis** dashboards.
+
+### 2. Sales Overview
 
 ![Sales Overview Dashboard](Screenshorts/02-Sales-Dashboard.png)
 
@@ -43,7 +52,7 @@ Get a high-level view of sales and orders through:
 - **Category and brand rankings:** Visual comparisons of order volume
 - **Interactive slicers:** Filter by brand, category, and city tier
 
-### 2. Product Analysis
+### 3. Product Analysis
 
 ![Product Analysis Dashboard](Screenshorts/03-Product-Dashboard.png)
 
@@ -57,7 +66,7 @@ Explore product-level performance with:
 - **Top 10 products:** Product name, brand, category, orders, and revenue
 - **Order status breakdown:** Cancelled, shipped, returned, and delivered
 
-### 3. Data Model
+### 4. Data Model
 
 ![Power BI Data Model](Screenshorts/04-Model-View.png)
 
@@ -100,7 +109,7 @@ The four screenshots used in this README are:
 | Product Analysis | `03-Product-Dashboard.png` |
 | Model View | `04-Model-View.png` |
 
-> **Image setup:** Keep all four screenshot files in the **same folder as `README.md`** so GitHub can display them correctly. If you move them into an `images/` folder, update the Markdown image paths accordingly.
+> **Image setup:** Keep all four screenshot files in the **`Screenshorts`** folder next to `README.md` so GitHub can display them correctly. If you move them to another folder, update the Markdown image paths accordingly.
 
 ## 🚀 How to Explore
 
