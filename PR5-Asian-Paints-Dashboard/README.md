@@ -17,6 +17,16 @@ The report includes a dedicated home page for navigation and five analytical das
 
 ---
 
+## 🎥 Project Demo
+
+Watch the project demonstration to explore the report pages, KPI cards, charts, slicers and navigation flow.
+
+<p align="center">
+  🔗 <b>Project Demo Video:</b> ▶️ <a href="https://drive.google.com/file/d/1RIHS40vf0FAzeH_pUFLePPVDIgU_mb5v/view?usp=sharing">Watch on Google Drive</a>
+</p>
+
+---
+
 ## 📊 Key Metrics & Analytical Coverage
 
 This report consolidates core business KPIs built using **DAX** measures and **Power Query** transformations to support decision-making across sales, operations, and distribution:
