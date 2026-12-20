@@ -1,29 +1,12 @@
-
 <div align="center">
-
-![Asian Paints Dashboard](https://capsule-render.vercel.app/api?type=waving&color=0:B5122B,50:E32655,100:F06A91&height=200&section=header&text=Asian%20Paints%20-%20Sales%20%26%20Performance%20Dashboard&fontSize=34&fontColor=FFFFFF&fontAlignY=40&desc=Power%20BI%20Based%20Sales%20Intelligence%20Project&descSize=17&descAlignY=65)
-
-</div>
-
-<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:b3002d,50:e03c62,100:ff7e5f&height=170&section=header&text=Asian%20Paints%20-%20Sales%20%26%20Performance%20Dashboard&fontSize=36&fontColor=ffffff&desc=Power%20BI%20Based%20Sales%20Intelligence%20Project&descSize=16&descAlignY=68" alt="Asian Paints Sales and Performance Dashboard Banner" width="100%"/>
 
 
+     An Interactive Business Intelligence Project | Microsoft Power BI
 
-# 🎨 Asian Paints - Sales & Performance Dashboard
-
-### Power BI Based Sales Intelligence Project
-
-![Asian Paints](https://img.shields.io/badge/Asian%20Paints-Sales%20Analytics-D92350?style=for-the-badge)
-
-
-
-
-
-### An Interactive Business Intelligence Project | Microsoft Power BI
-
-<img src="https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-<img src="https://img.shields.io/badge/Business%20Intelligence-Analytics-167D9A?style=for-the-badge" alt="Business Intelligence"/>
-<img src="https://img.shields.io/badge/Project-Sales%20Analytics-2E8B57?style=for-the-badge" alt="Sales Analytics"/>
+    <img src="https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+    <img src="https://img.shields.io/badge/Business%20Intelligence-Analytics-167D9A?style=for-the-badge" alt="Business Intelligence"/>
+    <img src="https://img.shields.io/badge/Project-Sales%20Analytics-2E8B57?style=for-the-badge" alt="Sales Analytics"/>
 
 **Transforming sales data into meaningful insights through interactive dashboards and data visualization.**
 
