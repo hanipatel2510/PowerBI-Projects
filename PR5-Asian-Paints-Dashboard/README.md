@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:b3002d,50:e03c62,100:ff7e5f&height=170&section=header&text=Asian%20Paints%20-%20Sales%20and%20Performance%20Dashboard&fontSize=36&fontColor=ffffff&desc=Power%20BI%20Based%20Sales%20Intelligence%20Project&descSize=16&descAlignY=68" alt="Asian Paints Sales and Performance Dashboard Banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b3002d,50:e03c62,100:ff7e5f&height=170&section=header&text=Asian%20Paints%20-%20Sales%20and%20Performance%20Dashboard&fontSize=36&fontColor=ffffff&desc=Power%20BI%20Based%20Sales%20Intelligence%20Project&descSize=16&descAlignY=68" alt="Asian Paints Sales and Performance Dashboard Banner" width="100%"/> 
 
   <img src="https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/Domain-Sales%20Analytics-D92350?style=for-the-badge" alt="Sales Analytics">
