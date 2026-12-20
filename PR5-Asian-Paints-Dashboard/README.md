@@ -1,7 +1,23 @@
 
 <div align="center">
 
-# 🎨 Asian Paints Sales & Performance Dashboard
+![Asian Paints Dashboard](https://capsule-render.vercel.app/api?type=waving&color=0:B5122B,50:E32655,100:F06A91&height=200&section=header&text=Asian%20Paints%20-%20Sales%20%26%20Performance%20Dashboard&fontSize=34&fontColor=FFFFFF&fontAlignY=40&desc=Power%20BI%20Based%20Sales%20Intelligence%20Project&descSize=17&descAlignY=65)
+
+</div>
+
+<div align="center">
+
+
+
+# 🎨 Asian Paints - Sales & Performance Dashboard
+
+### Power BI Based Sales Intelligence Project
+
+![Asian Paints](https://img.shields.io/badge/Asian%20Paints-Sales%20Analytics-D92350?style=for-the-badge)
+
+
+
+
 
 ### An Interactive Business Intelligence Project | Microsoft Power BI
 
