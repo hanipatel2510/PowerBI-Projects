@@ -1,89 +1,167 @@
+# 🎓 Student Performance Dashboard – Academic & Behavioral Insights
 
-# 🎓 Student Performance & Attendance Dashboard
-
-An interactive **Power BI** dashboard to track students' academic performance, attendance and behavior in one place.
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-Data_Analysis-blue?style=for-the-badge) ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 
 ## 📌 Project Overview
 
-This report helps teachers and school management monitor overall class performance and view the details of individual students.
+The **Student Performance Dashboard** is an interactive Power BI report designed to provide educators, administrators, and stakeholders with actionable insights into student academics, attendance patterns, and behavioral records. Built with a clean, modern purple-themed UI, this dashboard transforms raw educational data into dynamic visualizations that help track progress, identify at-risk students, and drive data-informed academic success.
 
-## 🎯 Objectives
+---
 
-- Track average score and score percentage
-- Monitor attendance percentage
-- Compare performance by subject, class and term
-- Review student behavior records
-- Identify students who need extra support
+## 🎯 Key Objectives
 
-## 📊 Dashboard Pages
+* **Academic Tracking:** Monitor student scores, subject-wise performance, and term-by-term score trends.
+* **Attendance Monitoring:** Analyze overall attendance rates, monthly trends, and reasons for student absences.
+* **Behavioral Insights:** Track behavioral incidents by category to support proactive student counseling.
+* **Interactive Navigation:** Deliver a seamless app-like experience using custom page navigation buttons, bookmarks, tooltips, and drill-through capabilities.
+
+---
+
+## 🗂️ Data Model & Tables
+
+The dashboard is powered by a structured relational data model containing the following tables:
+
+1. **`Students`**: Student demographics (`StudentID`, `Name`, `Class`, etc.)
+2. **`Scores`**: Exam results (`Subject`, `Term`, `Score`, `MaxScore`, etc.)
+3. **`Attendance`**: Daily attendance logs (`Date`, `Month Name`, `Year`, `Status`, `Reason`, `StudentID`)
+4. **`Behavior`**: Behavioral incident records and categories
+5. **`_Measure`**: Dedicated measure table holding all core DAX calculations
+
+---
+
+## 🧮 Key DAX Measures
+
+Some of the core DAX formulas used across the report include:
+
+```dax
+// Attendance Percentage
+Attendance % = 
+DIVIDE(
+    CALCULATE(COUNTROWS(Attendance), Attendance[Status] = "Present"),
+    COUNTROWS(Attendance),
+    0
+)
+
+// Total Present Days
+Total Present Days = 
+COUNTROWS(
+    FILTER(
+        Attendance,
+        Attendance[Status] = "Present"
+    )
+)
+
+// Total Absent Days
+Total Absent Days = 
+COUNTROWS(
+    FILTER(
+        Attendance,
+        Attendance[Status] = "Absent"
+    )
+)
+```
+
+Other key metrics included in the `_Measure` table:
+
+* `% Score`
+* `Avg Score`
+* `Behavior Count`
+* `Performance Category` (High / Medium / Low)
+* `Total Students`
+
+---
+
+## ✨ Key Features & Interactivity
+
+* **Conditional Formatting:**
+  * Icon-based indicators (`↑ High`, `→ Medium`, `↓ Low`) inside the *Performance Category* column.
+  * Red background highlights for low-performing scores (`< 40%`) to immediately flag at-risk students.
+* **Dynamic Slicers:** Filter across the entire report by `Year`, `Class`, `Status`, and `Month Name`.
+* **Custom Report Page Tooltips:** Hover over visuals to reveal granular student attendance and score breakdowns.
+* **Drill-Through Functionality:** Right-click any student row or visual to jump directly to detailed views.
+* **Bookmarks & Navigation:** Smooth transitions between *Academic View*, *Attendance Page*, and *Student Page* using configured Power BI bookmarks and styled navigation buttons.
+
+---
+
+## 📸 Dashboard Screenshots
 
 ### 1. Home Page
-Landing page of the report with navigation to the other pages.
+
+An interactive landing page with quick navigation cards (**Performance Analysis**, **Attendance Insights**, **Behavior Analysis**, and **Student Profile**).
 
 ![Home Page](screenshots/01-home.png)
 
+---
+
 ### 2. Academic Overview
-Overall performance with KPI cards, average score by subject and class, performance trend by term, and a student-wise performance summary table.
+
+Displays KPI cards (`Avg Score`, `Attendance %`, `% Score`, `Behavior Count`), monthly score trends, term-wise performance, behavior breakdown, and the *Student-wise Performance Summary* table with conditional formatting.
 
 ![Academic Overview](screenshots/02-academic-overview.png)
 
-### 3. Student Profile
-Detailed view of an individual student's scores, attendance and behavior.
+---
 
-![Student Profile](screenshots/03-student-profile.png)
+### 3. Attendance Page
 
-### 4. Tooltip Page
-Shows extra details when the user hovers over a visual.
+Dedicated attendance insights dashboard featuring `Year`, `Class`, and `Status` slicers, `Total Present Days` / `Total Absent Days` KPIs, monthly attendance columns, trend lines, absence reasons donut chart, and a detailed student attendance table.
 
-![Tooltip Page](screenshots/04-tooltip.png)
+![Attendance Page](screenshots/03-Attendence-page.png)
 
-## 🗂️ Data Model
+---
 
-| Table | Description |
-|---|---|
-| Students | Student details such as name, class and gender |
-| Scores | Subject, term, exam type, score and maximum score |
-| Attendance | Student attendance records |
-| Behavior | Student behavior records |
+### 4. Custom Tooltip
 
-## 🧮 Key Measures (DAX)
+Interactive hover tooltip showing detailed `% Score`, `Attendance %`, and visual breakdowns without cluttering the main canvas.
 
-- Total Students
-- Avg Score
-- % Score
-- Attendance %
-- Behavior Count
-- Performance measure
+![Tooltip View](screenshots/04-tooltip.png)
 
-## ✨ Features
+---
 
-- KPI cards for quick insights
-- Interactive charts and slicers
-- Bookmarks and buttons to switch views
-- Custom tooltip page
+### 5. Drill-Through Feature
 
-## 🛠️ Tools Used
+Allows users to right-click any data point or student entry to drill through into detailed individual records.
 
-- Power BI Desktop
-- Power Query
-- DAX
+![Drill-Through Feature](screenshots/05-drill-through.png)
 
-## 🚀 How to Use
+---
 
-1. Download or clone this repository.
-2. Open the `.pbix` file in Power BI Desktop.
-3. Use the buttons to move between views (in Desktop, hold **Ctrl** and click).
-4. Use slicers to filter the data.
+### 6. Bookmarks Configuration
 
-## 📁 Folder Structure
+Configured Power BI Report Bookmarks (`Academic View`, `Attendance page`, `Student page`) enabling smooth, app-like navigation across all report pages.
 
-```
-project-folder/
-├── README.md
-├── Student Performance Dashboard _ Academic & Behavioral Insights.pbix
-└── screenshots/
-    ├── 01-home.png
-    ├── 02-academic-overview.png
-    ├── 03-student-profile.png
-    └── 04-tooltip.png
-```
+![Bookmarks](screenshots/06-bookmark.png)
+
+---
+
+## 🛠️ Tools & Technologies Used
+
+* **Power BI Desktop** – Data modeling, visualization, UI/UX design, tooltips, drill-through, and bookmarks
+* **DAX (Data Analysis Expressions)** – Custom measures and calculated KPIs
+* **Power Query** – Data cleaning and transformation
+
+---
+
+## 🚀 How to Use This Project
+
+1. Download or clone this repository:
+
+   ```bash
+   git clone https://github.com/<your-username>/<your-repo-name>.git
+   ```
+2. Open the `.pbix` file in **Power BI Desktop**.
+3. Use the navigation buttons on the **Home** page (`View Details →`) to explore each section.
+4. Interact with slicers, hover for custom tooltips, and right-click rows to use drill-through.
+
+---
+
+## 💡 Future Enhancements
+
+* Add predictive analytics for forecasting student final exam scores.
+* Integrate row-level security (RLS) so teachers only see data for their assigned classes.
+* Publish to Power BI Service with automated scheduled refreshes.
+
+---
+
+## 👩‍💻 Author
+
+Developed as part of the **Power BI Practical Exam** project. Feel free to ⭐ this repository if you found it helpful!
