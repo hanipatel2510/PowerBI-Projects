@@ -105,7 +105,7 @@ Displays KPI cards (`Avg Score`, `Attendance %`, `% Score`, `Behavior Count`), m
 
 Dedicated attendance insights dashboard featuring `Year`, `Class`, and `Status` slicers, `Total Present Days` / `Total Absent Days` KPIs, monthly attendance columns, trend lines, absence reasons donut chart, and a detailed student attendance table.
 
-![Attendance Page](screenshots/03-Attendence-page.png)
+![Attendance Page](screenshots/03-attendence-page.png)
 
 ---
 
