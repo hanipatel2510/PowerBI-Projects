@@ -131,6 +131,11 @@ Configured Power BI Report Bookmarks (`Academic View`, `Attendance page`, `Stude
 
 ![Bookmarks](screenshots/06-bookmark.png)
 
+
+### 7. Model View
+
+![Model View](screenshots/07-model-view.png)
+
 ---
 
 ## 🛠️ Tools & Technologies Used
@@ -151,6 +156,24 @@ Configured Power BI Report Bookmarks (`Academic View`, `Attendance page`, `Stude
 2. Open the `.pbix` file in **Power BI Desktop**.
 3. Use the navigation buttons on the **Home** page (`View Details →`) to explore each section.
 4. Interact with slicers, hover for custom tooltips, and right-click rows to use drill-through.
+
+---
+
+
+## 📁 Repository Structure
+
+```text
+Student-Performance-Dashboard/
+├── screenshots/
+│   ├── 01-home.png
+│   ├── 02-academic-overview.png
+│   ├── 03-attendence-page.png
+│   ├── 04-tooltip.png
+│   ├── 05-drill-through.png
+│   ├── 06-bookmark.png
+│   └── 07-model-view.png
+├── Student Performance Dashboard - Academic & Behavioral Insights.pbix
+└── README.md
 
 ---
 
