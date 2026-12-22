@@ -174,6 +174,8 @@ Student-Performance-Dashboard/
 │   └── 07-model-view.png
 ├── Student Performance Dashboard - Academic & Behavioral Insights.pbix
 └── README.md
+```
+
 
 ---
 
